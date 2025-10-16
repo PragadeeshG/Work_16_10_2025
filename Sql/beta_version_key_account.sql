@@ -1,0 +1,16 @@
+create table if not exists beta_version_key_account(
+api_service_name_key Integer not null,
+beta_version_template_code Integer null,
+beta_version_tempalte_code_position varchar(255) null,
+beta_version_template_code_length varchar(255) null,
+beta_version_template_digits_position varchar(255) null,
+beta_version_template_digits_length varchar(255) null,
+json_valid char null,
+json_string varchar(255) null,
+base_object_name varchar(255) null,
+base_obj_serial_id varchar(255) null,
+json_length varchar(255) null,
+max_iteration varchar(255) null,
+longest_key varchar(255) null,
+hash_value varchar(255) null,
+constraint beta_version_key_account_pk primary key(api_service_name_key));

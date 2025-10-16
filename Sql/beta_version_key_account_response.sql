@@ -1,0 +1,15 @@
+create table if not exists beta_version_key_account_response(
+beta_version_template_id Integer not null,
+beta_version_template_owner varchar(255) null,
+active_account char null,
+beta_version_template_type_id Integer null,
+beta_version_template_type varchar(255) null,
+beta_version_template_status varchar(255) null,
+beta_version_template_description Integer null,
+authorizer_count Integer null,
+account_country_code varchar(255) null,
+account_region_code Integer null,
+account_definition varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint beta_version_key_account_response_pk primary key(beta_version_template_id));
